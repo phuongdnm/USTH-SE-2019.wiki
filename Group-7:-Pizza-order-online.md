@@ -12,3 +12,5 @@
 * HTML5, CSS and Boostrap 4
 * Express and NodeJS
 * MongoDB
+
+## Project Backlog file: https://docs.google.com/spreadsheets/d/1n4gGwveqTYOPr_ZGmhM7YNRdb_DddJ2qb2BYqO0Ix_E/edit#gid=1635770507
