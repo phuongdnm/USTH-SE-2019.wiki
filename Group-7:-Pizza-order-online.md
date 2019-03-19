@@ -6,8 +6,9 @@
 * Dinh Nhu Minh Phuong: leader, scrum master, front-end dev
 * Nguyen Trong Son: back-end dev, tester
 * Praise Oketola: back-end dev
-* Dang Minh Duc: front-end dev, data collecter
+* Dang Minh Duc: tester, data collecter
 
 ## Technologies:
 * HTML5, CSS and Boostrap 4
-* Express and MongoDB
+* Express and NodeJS
+* MongoDB
