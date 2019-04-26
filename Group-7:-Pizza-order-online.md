@@ -1,6 +1,6 @@
 # UPDATED: 
 * Heroku deploy can be found here: https://pizzaparadise.herokuapp.com/
-* Source code of the project: https://github.com/phuongminh2303/USTH-SE-2019/tree/project
+* Source code of the project: https://github.com/phuongminh2303/USTH-SE-2019/tree/project/Project
 
 # About the project:
 * We will create a website to **order pizza online**.
